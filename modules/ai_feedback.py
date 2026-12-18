@@ -1,4 +1,4 @@
-import os
+﻿import os
 
 def generate_feedback(resume_text,top_roles):
     key=os.getenv('GEMINI_API_KEY','').strip()
@@ -14,7 +14,8 @@ def generate_feedback(resume_text,top_roles):
         client=genai.Client(api_key=key)
         prompt=('Review this resume for educational improvement. Give concise, evidence-based suggestions. '
                 'Do not invent facts, skills or achievements. Do not evaluate protected traits. Resume:\n'+resume_text[:12000])
-        response=client.models.generate_content(model='gemini-2.5-flash',contents=prompt)
+        response=client.models.generate_content(model='gemini-3.5-flash-lite',contents=prompt)
         return response.text or 'The AI service returned no text. Try again later.'
     except Exception as exc:
         return f'Gemini feedback is currently unavailable ({exc}). Use the rule-based feedback shown in the analysis.'
+
