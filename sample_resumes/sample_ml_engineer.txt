@@ -1,0 +1,15 @@
+JAMIE DEVELOPER
+Email: jamie@example.com
+
+SUMMARY
+Entry-level machine learning student with hands-on academic project experience.
+
+SKILLS
+Python, Machine Learning, Scikit-learn, Pandas, NumPy, TensorFlow, Git, FastAPI
+
+EDUCATION
+Bachelor of Engineering in Artificial Intelligence and Machine Learning
+
+PROJECTS
+Prediction Model: Trained and evaluated a classification model using Scikit-learn.
+Image Classifier: Built a CNN using TensorFlow and evaluated model performance.

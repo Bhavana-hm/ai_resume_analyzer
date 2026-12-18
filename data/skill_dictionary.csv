@@ -1,0 +1,133 @@
+skill,category
+Python,Programming
+Java,Programming
+C,Programming
+C++,Programming
+C#,Programming
+JavaScript,Programming
+TypeScript,Programming
+PHP,Programming
+Ruby,Programming
+Go,Programming
+R,Programming
+Kotlin,Programming
+Swift,Programming
+Dart,Programming
+Bash,Programming
+PowerShell,Programming
+MATLAB,Programming
+Scala,Programming
+Rust,Programming
+Perl,Programming
+HTML,Web Development
+CSS,Web Development
+React,Web Development
+Angular,Web Development
+Vue.js,Web Development
+Node.js,Web Development
+Express.js,Web Development
+Django,Web Development
+Flask,Web Development
+FastAPI,Web Development
+Spring Boot,Web Development
+Bootstrap,Web Development
+Tailwind CSS,Web Development
+REST API,Web Development
+GraphQL,Web Development
+Next.js,Web Development
+jQuery,Web Development
+SQL,Databases
+MySQL,Databases
+PostgreSQL,Databases
+MongoDB,Databases
+SQLite,Databases
+Oracle Database,Databases
+Redis,Databases
+Firebase,Databases
+Cassandra,Databases
+Microsoft SQL Server,Databases
+Pandas,Data Science
+NumPy,Data Science
+Matplotlib,Data Science
+Seaborn,Data Science
+Plotly,Data Science
+Power BI,Data Science
+Tableau,Data Science
+Excel,Data Science
+Statistics,Data Science
+Data Visualization,Data Science
+ETL,Data Science
+Data Cleaning,Data Science
+Apache Spark,Data Science
+Hadoop,Data Science
+Machine Learning,Machine Learning
+Scikit-learn,Machine Learning
+Regression,Machine Learning
+Classification,Machine Learning
+Clustering,Machine Learning
+Random Forest,Machine Learning
+Decision Trees,Machine Learning
+XGBoost,Machine Learning
+LightGBM,Machine Learning
+Feature Engineering,Machine Learning
+Model Evaluation,Machine Learning
+Cross Validation,Machine Learning
+Time Series Analysis,Machine Learning
+Artificial Intelligence,AI and Deep Learning
+Deep Learning,AI and Deep Learning
+TensorFlow,AI and Deep Learning
+PyTorch,AI and Deep Learning
+Keras,AI and Deep Learning
+Neural Networks,AI and Deep Learning
+CNN,AI and Deep Learning
+RNN,AI and Deep Learning
+LSTM,AI and Deep Learning
+Computer Vision,AI and Deep Learning
+OpenCV,AI and Deep Learning
+YOLO,AI and Deep Learning
+Object Detection,AI and Deep Learning
+Image Processing,AI and Deep Learning
+NLP,NLP and Generative AI
+Natural Language Processing,NLP and Generative AI
+Transformers,NLP and Generative AI
+Hugging Face,NLP and Generative AI
+LLM,NLP and Generative AI
+Large Language Models,NLP and Generative AI
+RAG,NLP and Generative AI
+LangChain,NLP and Generative AI
+Prompt Engineering,NLP and Generative AI
+Word2Vec,NLP and Generative AI
+BERT,NLP and Generative AI
+Text Classification,NLP and Generative AI
+Sentiment Analysis,NLP and Generative AI
+spaCy,NLP and Generative AI
+NLTK,NLP and Generative AI
+Embeddings,NLP and Generative AI
+AWS,Cloud and DevOps
+Microsoft Azure,Cloud and DevOps
+Google Cloud,Cloud and DevOps
+GCP,Cloud and DevOps
+Docker,Cloud and DevOps
+Kubernetes,Cloud and DevOps
+Git,Cloud and DevOps
+GitHub,Cloud and DevOps
+GitLab,Cloud and DevOps
+CI/CD,Cloud and DevOps
+Jenkins,Cloud and DevOps
+Linux,Cloud and DevOps
+Terraform,Cloud and DevOps
+MLflow,Cloud and DevOps
+Streamlit,Cloud and DevOps
+Heroku,Cloud and DevOps
+Jupyter Notebook,Other Tools
+VS Code,Other Tools
+Postman,Other Tools
+Agile,Other Tools
+Scrum,Other Tools
+Figma,Other Tools
+PowerPoint,Other Tools
+Communication,Other Tools
+Teamwork,Other Tools
+Problem Solving,Other Tools
+Leadership,Other Tools
+Project Management,Other Tools

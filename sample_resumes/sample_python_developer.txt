@@ -1,0 +1,14 @@
+TAYLOR STUDENT
+Email: taylor@example.com
+
+SUMMARY
+Junior Python developer interested in backend application development.
+
+SKILLS
+Python, SQL, Flask, FastAPI, REST API, Git, SQLite, Docker
+
+EDUCATION
+Bachelor of Engineering, 2026
+
+PROJECTS
+Task API: Developed REST API endpoints with FastAPI and stored records in SQLite.

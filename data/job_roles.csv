@@ -1,0 +1,19 @@
+role,description,required_skills,preferred_skills,experience_level
+Data Analyst,Analyze data and communicate business insights.,Python;SQL;Excel;Pandas;Power BI;Statistics;Data Visualization,Tableau;NumPy;MySQL,Entry level
+Data Scientist,Build statistical and machine-learning solutions from data.,Python;SQL;Pandas;NumPy;Statistics;Machine Learning;Scikit-learn,TensorFlow;PyTorch;Power BI;Feature Engineering,Entry level
+Machine Learning Engineer,"Develop, evaluate and deploy machine-learning models.",Python;Machine Learning;Scikit-learn;Pandas;NumPy;FastAPI;Docker,TensorFlow;PyTorch;MLflow;AWS;Git,Entry level
+AI Engineer,Build AI applications using ML and modern AI techniques.,Python;Artificial Intelligence;Machine Learning;Deep Learning;LLM;REST API,PyTorch;TensorFlow;RAG;Docker;AWS,Entry level
+NLP Engineer,Build applications that process and understand human language.,Python;NLP;Natural Language Processing;Transformers;Hugging Face;spaCy,BERT;NLTK;LLM;Embeddings;RAG,Entry level
+Computer Vision Engineer,Build systems that interpret images and video.,Python;OpenCV;Computer Vision;CNN;Deep Learning;Image Processing,YOLO;PyTorch;TensorFlow;Object Detection,Entry level
+Python Developer,"Develop backend services, automation and Python applications.",Python;SQL;Git;REST API;Flask,Django;FastAPI;Docker;PostgreSQL,Entry level
+Java Developer,Develop Java applications and backend services.,Java;SQL;OOP;Git;REST API,Spring Boot;MySQL;Docker;Maven,Entry level
+Software Developer,"Design, develop, test and maintain software applications.",Programming;Git;SQL;Problem Solving;OOP,Java;Python;JavaScript;CI/CD;REST API,Entry level
+Full Stack Developer,Build frontend and backend web applications.,HTML;CSS;JavaScript;React;Node.js;SQL;REST API;Git,MongoDB;Express.js;Docker;TypeScript,Entry level
+Frontend Developer,Create responsive and accessible user interfaces.,HTML;CSS;JavaScript;React;Git,Angular;Vue.js;TypeScript;Figma;Tailwind CSS,Entry level
+Backend Developer,"Build APIs, business logic and server-side systems.",Python;Java;SQL;REST API;Git,FastAPI;Django;Spring Boot;Docker;Redis,Entry level
+Data Engineer,Build reliable data pipelines and data platforms.,Python;SQL;ETL;Apache Spark;Data Cleaning,Hadoop;AWS;Docker;PostgreSQL;Airflow,Entry level
+Cloud Engineer,Build and maintain cloud infrastructure and services.,AWS;Microsoft Azure;Linux;Docker;Networking;Git,Kubernetes;Terraform;CI/CD;Google Cloud,Entry level
+Business Intelligence Analyst,Create dashboards and reporting for business decisions.,SQL;Excel;Power BI;Data Visualization;Statistics,Tableau;Python;Pandas;ETL,Entry level
+DevOps Engineer,Automate software delivery and infrastructure operations.,Linux;Git;Docker;CI/CD;Bash,Kubernetes;Jenkins;AWS;Terraform;Python,Entry level
+Database Developer,"Design, query and maintain relational database systems.",SQL;MySQL;PostgreSQL;Database Design,Oracle Database;Redis;Python;ETL,Entry level
+QA Automation Engineer,Test software quality using automated test frameworks.,Python;Programming;Git;Testing;Problem Solving,Selenium;Pytest;Java;CI/CD;Postman,Entry level

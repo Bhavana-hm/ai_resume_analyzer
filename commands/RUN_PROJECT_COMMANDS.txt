@@ -1,0 +1,65 @@
+﻿AI RESUME ANALYZER - PROJECT RUN COMMANDS
+=========================================
+
+1. GO TO PROJECT FOLDER
+
+cd "C:\Users\BHAVANA H M\Downloads\ai_resume_analyzer_complete\ai_resume_analyzer"
+
+
+2. ACTIVATE VIRTUAL ENVIRONMENT
+
+.\.venv\Scripts\Activate.ps1
+
+
+3. IF ACTIVATION IS BLOCKED
+
+Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
+.\.venv\Scripts\Activate.ps1
+
+
+4. CHECK PYTHON VERSION
+
+python --version
+
+
+5. INSTALL PROJECT DEPENDENCIES (ONLY IF REQUIRED)
+
+python -m pip install --upgrade pip
+python -m pip install -r requirements.txt
+
+
+6. RUN THE PROJECT
+
+python -m streamlit run app.py
+
+
+7. OPEN PROJECT IN BROWSER
+
+http://localhost:8501
+
+
+8. STOP THE PROJECT
+
+Press Ctrl + C in PowerShell.
+
+
+9. RUN PROJECT TESTS
+
+python -m pytest
+
+
+10. CHECK INSTALLED PACKAGES
+
+python -m pip list
+
+
+11. UPDATE REQUIREMENTS FILE (ONLY WHEN NEEDED)
+
+python -m pip freeze > requirements.txt
+
+
+IMPORTANT:
+- Always open the correct project folder first.
+- Activate .venv before running the application.
+- Keep your .env file and API keys safe.
+- Do not delete the database or uploaded files.

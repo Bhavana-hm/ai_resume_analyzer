@@ -1,0 +1,16 @@
+ALEX STUDENT
+Email: alex.student@example.com
+Phone: +91 9000000000
+
+PROFESSIONAL SUMMARY
+Entry-level data analyst interested in data-driven decision making.
+
+SKILLS
+Python, SQL, Excel, Pandas, NumPy, Power BI, Statistics, Data Visualization
+
+EDUCATION
+Bachelor of Engineering in Computer Science, 2026
+
+PROJECTS
+Sales Dashboard: Cleaned sales data using Pandas and created a Power BI dashboard.
+Customer Analysis: Used SQL queries to identify customer trends and summarize results.
